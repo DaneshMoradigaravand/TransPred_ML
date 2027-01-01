@@ -1,3 +1,21 @@
+> ### This project has been merged into PanPred
+>
+> The models and the input formats described here are now part of
+> **[PanPred](https://github.com/DaneshMoradigaravand/PanPred)**, which predicts
+> both antibiotic resistance and growth under sub-inhibitory concentrations from
+> the same genome, in one application. PanPred ships 33 trained growth models
+> covering six antimicrobials at three concentrations each, so nothing here has
+> to be run to get a prediction.
+>
+> - **Use PanPred instead**: [github.com/DaneshMoradigaravand/PanPred](https://github.com/DaneshMoradigaravand/PanPred)
+> - **How the growth models work**: [docs/GROWTH.md](https://github.com/DaneshMoradigaravand/PanPred/blob/master/docs/GROWTH.md)
+> - **What was merged, and how it compares with the numbers below**:
+>   [Projects merged into PanPred](https://github.com/DaneshMoradigaravand/PanPred#projects-merged-into-panpred)
+>
+> This repository stays up as the record of the paper: the analysis notebook, the
+> three predictor matrices and the cross-validation results are all still here,
+> and PanPred's growth models were trained from them.
+
 # Machine learning prediction of resistance to sub-inhibitory antimicrobial concentrations from Escherichia coli genomes
 
 Sam Benkwitz-Bedford,
